@@ -27,7 +27,7 @@ source:
     target_directory: src/lib/omniORBpy
 
 build:
-  number: 1
+  number: 2
 
 outputs:
   - staging:
@@ -194,9 +194,9 @@ outputs:
           imports:
             - omniidl
             - omniidl_be
-      -  script:
-           - omniidl -bcxx idl/echo.idl
-         files:
+      - script:
+          - omniidl -bcxx idl/echo.idl
+        files:
           source:
             - idl/echo.idl
       - package_contents:
