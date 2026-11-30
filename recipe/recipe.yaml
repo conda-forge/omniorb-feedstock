@@ -43,7 +43,7 @@ outputs:
           then:
             - gnuconfig
             - autoconf
-            - pkg-config
+            - pkgconf
         - if: win
           then:
             - m2-base
@@ -227,7 +227,7 @@ outputs:
           then:
             - gnuconfig
             - autoconf
-            - pkg-config
+            - pkgconf
         - if: win
           then:
             - m2-base
